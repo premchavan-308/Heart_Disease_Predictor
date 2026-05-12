@@ -7,7 +7,7 @@
 An advanced Machine Learning web application designed to predict the likelihood of heart disease based on clinical parameters. Built with **Streamlit** and **K-Nearest Neighbors (KNN)**.
 
 ## 🚀 Live Demo
-[Link to your deployed Streamlit app here]
+https://xycwjydtnwc3ttmhxcopbe.streamlit.app/
 
 ## ✨ Features
 - **Modern UI:** Clean, glassmorphism-inspired dashboard.
